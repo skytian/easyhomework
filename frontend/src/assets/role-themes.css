@@ -1,0 +1,371 @@
+/* 角色主题样式文件 */
+
+/* 基础CSS变量定义 */
+:root {
+  /* 默认主题变量 */
+  --theme-primary: #FF6B35;
+  --theme-secondary: #2C3E50;
+  --theme-background: #F8F9FA;
+  --theme-surface: #FFFFFF;
+  --theme-text-primary: #1F2937;
+  --theme-text-secondary: #6B7280;
+  --theme-text-disabled: #9CA3AF;
+  --theme-font-base: 1rem;
+  --theme-font-lg: 1.125rem;
+  --theme-font-xl: 1.25rem;
+  --theme-spacing-md: 1rem;
+  --theme-spacing-lg: 1.5rem;
+  --theme-border-radius: 0.5rem;
+  --theme-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --theme-icon-size: 1.5rem;
+  --theme-button-height: 2.5rem;
+  --theme-card-padding: 1.5rem;
+  --theme-max-width: 1200px;
+}
+
+/* 父母角色主题 - 专业简洁 */
+.role-parent {
+  --theme-primary: #FF6B35;
+  --theme-secondary: #2C3E50;
+  --theme-background: #F8F9FA;
+  --theme-surface: #FFFFFF;
+  --theme-text-primary: #1F2937;
+  --theme-text-secondary: #6B7280;
+  --theme-text-disabled: #9CA3AF;
+  --theme-font-base: 1rem;
+  --theme-font-lg: 1.125rem;
+  --theme-font-xl: 1.25rem;
+  --theme-spacing-md: 1rem;
+  --theme-spacing-lg: 1.5rem;
+  --theme-border-radius: 0.5rem;
+  --theme-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --theme-icon-size: 1.5rem;
+  --theme-button-height: 2.5rem;
+  --theme-card-padding: 1.5rem;
+  --theme-max-width: 1200px;
+}
+
+.role-parent .el-button {
+  height: var(--theme-button-height);
+  border-radius: var(--theme-border-radius);
+  font-size: var(--theme-font-base);
+}
+
+.role-parent .el-card {
+  border-radius: var(--theme-border-radius);
+  box-shadow: var(--theme-shadow);
+}
+
+.role-parent .role-icon {
+  width: var(--theme-icon-size);
+  height: var(--theme-icon-size);
+}
+
+/* 祖父母角色主题 - 适老化设计 */
+.role-grandparent {
+  --theme-primary: #27AE60;
+  --theme-secondary: #34495E;
+  --theme-background: #FAFAFA;
+  --theme-surface: #FFFFFF;
+  --theme-text-primary: #2C3E50;
+  --theme-text-secondary: #5D6D7E;
+  --theme-text-disabled: #85929E;
+  --theme-font-base: 1.25rem; /* 更大的基础字体 */
+  --theme-font-lg: 1.5rem;
+  --theme-font-xl: 1.75rem;
+  --theme-spacing-md: 1.5rem; /* 更大的间距 */
+  --theme-spacing-lg: 2rem;
+  --theme-border-radius: 0.75rem;
+  --theme-shadow: 0 6px 12px -2px rgba(0, 0, 0, 0.15);
+  --theme-icon-size: 2rem; /* 更大的图标 */
+  --theme-button-height: 3.5rem; /* 更高的按钮 */
+  --theme-card-padding: 2rem;
+  --theme-max-width: 800px;
+}
+
+.role-grandparent {
+  font-size: var(--theme-font-base);
+  line-height: 1.6; /* 更大的行高，便于阅读 */
+}
+
+.role-grandparent .el-button {
+  height: var(--theme-button-height);
+  border-radius: var(--theme-border-radius);
+  font-size: var(--theme-font-lg);
+  font-weight: 600;
+  padding: 0 2rem;
+  min-width: 120px;
+}
+
+.role-grandparent .el-button--primary {
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  box-shadow: 0 2px 4px rgba(39, 174, 96, 0.3);
+}
+
+.role-grandparent .el-card {
+  border-radius: var(--theme-border-radius);
+  box-shadow: var(--theme-shadow);
+  border: 2px solid #E8F5E8; /* 更明显的边框 */
+}
+
+.role-grandparent .role-icon {
+  width: var(--theme-icon-size);
+  height: var(--theme-icon-size);
+}
+
+.role-grandparent h1 {
+  font-size: var(--theme-font-xl);
+  font-weight: 700;
+  color: var(--theme-text-primary);
+}
+
+.role-grandparent h2 {
+  font-size: var(--theme-font-lg);
+  font-weight: 600;
+  color: var(--theme-text-primary);
+}
+
+.role-grandparent h3 {
+  font-size: var(--theme-font-base);
+  font-weight: 600;
+  color: var(--theme-text-primary);
+}
+
+.role-grandparent p {
+  font-size: var(--theme-font-base);
+  color: var(--theme-text-secondary);
+  line-height: 1.6;
+}
+
+/* 高对比度模式 */
+.role-grandparent .high-contrast {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.role-grandparent .high-contrast .el-button--primary {
+  background-color: #FFFF00;
+  color: #000000;
+  border-color: #FFFF00;
+}
+
+/* 儿童角色主题 - 活泼可爱 */
+.role-child {
+  --theme-primary: #FF6B9D;
+  --theme-secondary: #4ECDC4;
+  --theme-background: #FFF9E6;
+  --theme-surface: #FFFFFF;
+  --theme-text-primary: #2C3E50;
+  --theme-text-secondary: #5D6D7E;
+  --theme-text-disabled: #95A5A6;
+  --theme-font-base: 1.125rem; /* 稍大的字体 */
+  --theme-font-lg: 1.375rem;
+  --theme-font-xl: 1.625rem;
+  --theme-spacing-md: 1rem;
+  --theme-spacing-lg: 1.5rem;
+  --theme-border-radius: 1rem; /* 更圆润的边角 */
+  --theme-shadow: 0 8px 16px -4px rgba(255, 107, 157, 0.2);
+  --theme-icon-size: 2.5rem; /* 大图标 */
+  --theme-button-height: 3rem; /* 大按钮 */
+  --theme-card-padding: 1.5rem;
+  --theme-max-width: 600px;
+}
+
+.role-child {
+  background: linear-gradient(135deg, #FFF9E6 0%, #FFF0F5 100%);
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+
+.role-child .el-button {
+  height: var(--theme-button-height);
+  border-radius: var(--theme-border-radius);
+  font-size: var(--theme-font-lg);
+  font-weight: 600;
+  padding: 0 1.5rem;
+  transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  box-shadow: 0 4px 12px rgba(255, 107, 157, 0.3);
+}
+
+.role-child .el-button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 107, 157, 0.4);
+}
+
+.role-child .el-button--primary {
+  background: linear-gradient(135deg, #FF6B9D 0%, #FF8FA3 100%);
+  border: none;
+  color: white;
+}
+
+.role-child .el-button--secondary {
+  background: linear-gradient(135deg, #4ECDC4 0%, #7FDBDA 100%);
+  border: none;
+  color: white;
+}
+
+.role-child .el-card {
+  border-radius: var(--theme-border-radius);
+  box-shadow: var(--theme-shadow);
+  border: 3px solid #FFE4E1;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFF8F8 100%);
+  transition: all 0.3s ease;
+}
+
+.role-child .el-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(255, 107, 157, 0.25);
+}
+
+.role-child .role-icon {
+  width: var(--theme-icon-size);
+  height: var(--theme-icon-size);
+  filter: drop-shadow(2px 2px 4px rgba(255, 107, 157, 0.3));
+}
+
+.role-child h1 {
+  font-size: var(--theme-font-xl);
+  font-weight: 700;
+  color: var(--theme-primary);
+  text-shadow: 2px 2px 4px rgba(255, 107, 157, 0.2);
+}
+
+.role-child h2 {
+  font-size: var(--theme-font-lg);
+  font-weight: 600;
+  color: var(--theme-secondary);
+}
+
+.role-child h3 {
+  font-size: var(--theme-font-base);
+  font-weight: 600;
+  color: var(--theme-text-primary);
+}
+
+.role-child p {
+  font-size: var(--theme-font-base);
+  color: var(--theme-text-secondary);
+  line-height: 1.5;
+}
+
+/* 儿童专用动画效果 */
+.role-child .bounce-enter-active {
+  animation: bounce-in 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.role-child .bounce-leave-active {
+  animation: bounce-out 0.3s ease-in;
+}
+
+@keyframes bounce-in {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes bounce-out {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+/* 儿童专用彩虹边框效果 */
+.role-child .rainbow-border {
+  position: relative;
+  background: linear-gradient(45deg, #FF6B9D, #4ECDC4, #FFE66D, #FF6B9D);
+  background-size: 400% 400%;
+  animation: rainbow 3s ease infinite;
+  padding: 3px;
+  border-radius: var(--theme-border-radius);
+}
+
+.role-child .rainbow-border::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: calc(var(--theme-border-radius) - 3px);
+  z-index: -1;
+}
+
+@keyframes rainbow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .role-grandparent {
+    --theme-font-base: 1.125rem;
+    --theme-font-lg: 1.375rem;
+    --theme-font-xl: 1.625rem;
+    --theme-button-height: 3rem;
+    --theme-icon-size: 1.75rem;
+  }
+  
+  .role-child {
+    --theme-font-base: 1rem;
+    --theme-font-lg: 1.25rem;
+    --theme-font-xl: 1.5rem;
+    --theme-button-height: 2.75rem;
+    --theme-icon-size: 2rem;
+  }
+}
+
+/* 通用工具类 */
+.role-text {
+  color: var(--theme-text-primary);
+  font-size: var(--theme-font-base);
+}
+
+.role-text-secondary {
+  color: var(--theme-text-secondary);
+  font-size: var(--theme-font-base);
+}
+
+.role-button {
+  height: var(--theme-button-height);
+  border-radius: var(--theme-border-radius);
+  font-size: var(--theme-font-base);
+}
+
+.role-card {
+  border-radius: var(--theme-border-radius);
+  box-shadow: var(--theme-shadow);
+  padding: var(--theme-card-padding);
+}
+
+.role-icon {
+  width: var(--theme-icon-size);
+  height: var(--theme-icon-size);
+}
+
+.role-container {
+  max-width: var(--theme-max-width);
+  margin: 0 auto;
+  padding: var(--theme-spacing-md);
+}
